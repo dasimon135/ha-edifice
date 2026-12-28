@@ -1,6 +1,6 @@
 # Edifice ENT for Home Assistant
 
-[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/integration)
+[![Marketplace Default](https://img.shields.io/badge/Marketplace-Default-41BDF5.svg)](https://github.com/hacs/integration)
 
 School homework, notes from the teachers and unread mail from your child's ENT, in Home
 Assistant.
@@ -223,16 +223,16 @@ content: >
 
 ## Installation
 
-### With HACS
+### From the Marketplace
 
-**From HACS (recommended).** Edifice ENT is in the default HACS store, so there
-is no custom repository to add. This button opens it in HACS on your own Home
-Assistant: download **Edifice ENT**, then restart Home Assistant.
+**Recommended.** Edifice ENT is in the Marketplace (HACS before Home Assistant 2026.11),
+so there is no custom repository to add. This button opens it there on your own Home
+Assistant: install **Edifice ENT**, then restart Home Assistant if it asks for it.
 
-[![Open the Edifice ENT repository inside your Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=dasimon135&repository=ha-edifice&category=integration)
+[![Open the Edifice ENT repository in the Home Assistant Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=dasimon135&repository=ha-edifice&category=integration)
 
-If the button does not reach your instance, open HACS and search for
-**Edifice ENT** instead.
+If the button does not reach your instance, open **Settings → Marketplace** and
+search for **Edifice ENT** instead.
 
 ### Manually
 
